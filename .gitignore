@@ -1,0 +1,18 @@
+# Keep large source scenes out of the presentation repository.
+data/raw/
+*.tar
+*.TIF
+*.tif
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.aux.xml
+
+# Local GIS and editor files.
+*.qgz
+*.qgs
+*.lock
+.DS_Store
+Thumbs.db
